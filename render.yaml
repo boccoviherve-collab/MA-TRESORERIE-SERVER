@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tresorerie-server
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: ADMIN_SECRET
+        value: tresorerie-admin-2024
+      - key: PORT
+        value: 3000
